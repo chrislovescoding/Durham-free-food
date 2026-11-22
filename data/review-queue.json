@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-11-21T01:13:45.917873Z",
+  "updated_at": "2026-11-22T00:11:00.408121Z",
   "candidates": [
-    {
-      "title": "Bicester Village Day Trip",
-      "source_url": "https://durhamsu.native.fm/event/bicester-village-day-trip/296139",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
     {
       "title": "Sun 22 Nov 13:00 Intermediate Hoop",
       "source_url": "https://durhamsu.native.fm/event/sun-22-nov-13-00-intermediate-hoop/297276",
@@ -25,6 +18,13 @@
     {
       "title": "Sun 22 Nov 15:00 Beginners Hoop",
       "source_url": "https://durhamsu.native.fm/event/sun-22-nov-15-00-beginners-hoop/297277",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Mahjong & Noodles",
+      "source_url": "https://durhamsu.native.fm/event/mahjong-noodles/297752",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
