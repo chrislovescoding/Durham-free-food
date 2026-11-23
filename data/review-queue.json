@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-11-22T00:11:00.408121Z",
+  "updated_at": "2026-11-23T00:39:03.856007Z",
   "candidates": [
-    {
-      "title": "Sun 22 Nov 13:00 Intermediate Hoop",
-      "source_url": "https://durhamsu.native.fm/event/sun-22-nov-13-00-intermediate-hoop/297276",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Sun 22Nov 14:00 Open Training",
-      "source_url": "https://durhamsu.native.fm/event/sun-22nov-14-00-open-training/297279",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Sun 22 Nov 15:00 Beginners Hoop",
-      "source_url": "https://durhamsu.native.fm/event/sun-22-nov-15-00-beginners-hoop/297277",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
     {
       "title": "Mahjong & Noodles",
       "source_url": "https://durhamsu.native.fm/event/mahjong-noodles/297752",
@@ -39,6 +18,13 @@
     {
       "title": "Chrimmer Meet Food Ticket (OLDIE)",
       "source_url": "https://durhamsu.native.fm/event/chrimmer-meet-food-ticket-oldie/297369",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Newcastle Inter-Uni RPD !",
+      "source_url": "https://durhamsu.native.fm/event/newcastle-inter-uni-rpd/297776",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
@@ -67,13 +53,6 @@
     {
       "title": "DUSAGG Christmas Sleepover 2026 - Standard Ticket (incl overnight)",
       "source_url": "https://durhamsu.native.fm/event/dusagg-christmas-sleepover-2026-standard-ticket-incl-overnight/297370",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "PhysSoc and AstroSoc Christmas Dinner 2026",
-      "source_url": "https://durhamsu.native.fm/event/physsoc-and-astrosoc-christmas-dinner-2026/297040",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
