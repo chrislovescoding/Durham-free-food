@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-11-23T00:39:03.856007Z",
+  "updated_at": "2026-11-24T04:40:16.098071Z",
   "candidates": [
+    {
+      "title": "Wed 25 Nov 13:30 Returning Beginners Silks",
+      "source_url": "https://durhamsu.native.fm/event/wed-25-nov-13-30-returning-beginners-silks/297810",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Wed 25 Nov 14:30 Beginners Silks",
+      "source_url": "https://durhamsu.native.fm/event/wed-25-nov-14-30-beginners-silks/297811",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
     {
       "title": "Mahjong & Noodles",
       "source_url": "https://durhamsu.native.fm/event/mahjong-noodles/297752",
@@ -16,6 +30,13 @@
       "source_id": "durham-su-native"
     },
     {
+      "title": "Fri 27 Nov 14:30 Open Training",
+      "source_url": "https://durhamsu.native.fm/event/fri-27-nov-14-30-open-training/297809",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
       "title": "Chrimmer Meet Food Ticket (OLDIE)",
       "source_url": "https://durhamsu.native.fm/event/chrimmer-meet-food-ticket-oldie/297369",
       "kind": "needs_food_confirmation",
@@ -25,6 +46,13 @@
     {
       "title": "Newcastle Inter-Uni RPD !",
       "source_url": "https://durhamsu.native.fm/event/newcastle-inter-uni-rpd/297776",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Nothern Societies Event",
+      "source_url": "https://durhamsu.native.fm/event/nothern-societies-event/297816",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
