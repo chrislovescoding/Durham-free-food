@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-11-25T03:26:26.307870Z",
+  "updated_at": "2026-11-26T02:42:41.538884Z",
   "candidates": [
-    {
-      "title": "Wed 25 Nov 13:30 Returning Beginners Silks",
-      "source_url": "https://durhamsu.native.fm/event/wed-25-nov-13-30-returning-beginners-silks/297810",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Wed 25 Nov 14:30 Beginners Silks",
-      "source_url": "https://durhamsu.native.fm/event/wed-25-nov-14-30-beginners-silks/297811",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Mahjong & Noodles",
-      "source_url": "https://durhamsu.native.fm/event/mahjong-noodles/297752",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
     {
       "title": "Dinner with Seb Pollington",
       "source_url": "https://durhamsu.native.fm/event/dinner-with-seb-pollington/297476",
@@ -46,6 +25,13 @@
     {
       "title": "Newcastle Inter-Uni RPD !",
       "source_url": "https://durhamsu.native.fm/event/newcastle-inter-uni-rpd/297776",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Boba Society x Tea Art Society: Matcha Boba and Performative Man Contest",
+      "source_url": "https://durhamsu.native.fm/event/boba-society-x-tea-art-society-matcha-boba-and-performative-man-contest/298109",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
@@ -81,6 +67,13 @@
     {
       "title": "DUSAGG Christmas Sleepover 2026 - Standard Ticket (incl overnight)",
       "source_url": "https://durhamsu.native.fm/event/dusagg-christmas-sleepover-2026-standard-ticket-incl-overnight/297370",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Course Rep Christmas Social (2026)",
+      "source_url": "https://durhamsu.native.fm/event/course-rep-christmas-social-2026/298120",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
