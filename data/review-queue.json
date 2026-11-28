@@ -1,23 +1,16 @@
 {
-  "updated_at": "2026-11-27T02:42:44.330451Z",
+  "updated_at": "2026-11-28T02:32:28.275752Z",
   "candidates": [
-    {
-      "title": "Fri 27 Nov 14:30 Open Training",
-      "source_url": "https://durhamsu.native.fm/event/fri-27-nov-14-30-open-training/297809",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Chrimmer Meet Food Ticket (OLDIE)",
-      "source_url": "https://durhamsu.native.fm/event/chrimmer-meet-food-ticket-oldie/297369",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
     {
       "title": "Newcastle Inter-Uni RPD !",
       "source_url": "https://durhamsu.native.fm/event/newcastle-inter-uni-rpd/297776",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Study Session",
+      "source_url": "https://durhamsu.native.fm/event/study-session-6/298316",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
@@ -32,6 +25,13 @@
     {
       "title": "Nothern Societies Event",
       "source_url": "https://durhamsu.native.fm/event/nothern-societies-event/297816",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Cosyfest",
+      "source_url": "https://durhamsu.native.fm/event/cosyfest/298318",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
