@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:05:50.709840Z",
+  "updated_at": "2026-11-30T01:51:31.941323Z",
   "candidates": [
     {
       "title": "Study Session",
@@ -32,6 +32,13 @@
     {
       "title": "DU x NU Scuba Diving Winter Ball",
       "source_url": "https://durhamsu.native.fm/event/du-x-nu-scuba-diving-winter-ball/297477",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Christmas dinner @ Spags",
+      "source_url": "https://durhamsu.native.fm/event/christmas-dinner-spags/298389",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
@@ -305,15 +312,6 @@
       "kind": "social_post_review",
       "reason": "Image text is missing, unreadable or incomplete; inspect the original images and caption",
       "needs_visual_review": true
-    },
-    {
-      "title": "We loved meeting you all today at the freshers fair. If you missed us or want to meet even more of the society then join us at our annual welcome pizz",
-      "source_id": "social-instagram",
-      "source_url": "https://www.instagram.com/p/Dd65922idCa/",
-      "post_id": "social-380b119cfdf5603842",
-      "society": "Computing",
-      "kind": "social_post_review",
-      "reason": "Food mentioned without an explicit free-food promise"
     },
     {
       "kind": "ai_post_review",
