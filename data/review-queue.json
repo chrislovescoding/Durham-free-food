@@ -1,18 +1,25 @@
 {
-  "updated_at": "2026-11-30T01:51:31.941323Z",
+  "updated_at": "2026-12-01T09:19:07.490026Z",
   "candidates": [
     {
-      "title": "Study Session",
-      "source_url": "https://durhamsu.native.fm/event/study-session-6/298316",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
+      "title": "Tuseday life drawing",
+      "source_url": "https://durhamsu.native.fm/event/tuseday-life-drawing/295339",
+      "kind": "parse_error",
+      "reason": "504 Server Error: Gateway Time-out for url: https://durhamsu.native.fm/event/tuseday-life-drawing/295339",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Mat Pilates with Victoria",
+      "source_url": "https://durhamsu.native.fm/event/mat-pilates-with-victoria-7/298368",
+      "kind": "parse_error",
+      "reason": "504 Server Error: Gateway Time-out for url: https://durhamsu.native.fm/event/mat-pilates-with-victoria-7/298368",
       "source_id": "durham-su-native"
     },
     {
       "title": "Boba Society x Tea Art Society: Matcha Boba and Performative Man Contest",
       "source_url": "https://durhamsu.native.fm/event/boba-society-x-tea-art-society-matcha-boba-and-performative-man-contest/298109",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
+      "kind": "parse_error",
+      "reason": "504 Server Error: Gateway Time-out for url: https://durhamsu.native.fm/event/boba-society-x-tea-art-society-matcha-boba-and-performative-man-contest/298109",
       "source_id": "durham-su-native"
     },
     {
@@ -23,8 +30,36 @@
       "source_id": "durham-su-native"
     },
     {
+      "title": "Wed 2nd Dec 13:30 Returning Beginners Silks",
+      "source_url": "https://durhamsu.native.fm/event/wed-2nd-dec-13-30-returning-beginners-silks/298414",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Wed 25 Nov 14:30 Beginners Silks",
+      "source_url": "https://durhamsu.native.fm/event/wed-25-nov-14-30-beginners-silks-1/298424",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
       "title": "Cosyfest",
       "source_url": "https://durhamsu.native.fm/event/cosyfest/298318",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Thurs 3rd Dec 16:15 Open Training",
+      "source_url": "https://durhamsu.native.fm/event/thurs-3rd-dec-16-15-open-training/298423",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Pottery Painting",
+      "source_url": "https://durhamsu.native.fm/event/pottery-painting-33/298527",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
@@ -39,6 +74,20 @@
     {
       "title": "Christmas dinner @ Spags",
       "source_url": "https://durhamsu.native.fm/event/christmas-dinner-spags/298389",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Fri 4th Dec 14:30 Intermediate Hoop",
+      "source_url": "https://durhamsu.native.fm/event/fri-4th-dec-14-30-intermediate-hoop/298421",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Fri 4th Dec 15:30 Beginners Hoop",
+      "source_url": "https://durhamsu.native.fm/event/fri-4th-dec-15-30-beginners-hoop/298422",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
@@ -65,8 +114,36 @@
       "source_id": "durham-su-native"
     },
     {
+      "title": "Wed 9th Dec 13:30 Intermediate Aerial Christmas Party",
+      "source_url": "https://durhamsu.native.fm/event/wed-9th-dec-13-30-intermediate-aerial-christmas-party/298415",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "Wed 9th Dec 14:30 Beginners Aerial Christmas Party",
+      "source_url": "https://durhamsu.native.fm/event/wed-9th-dec-14-30-beginners-aerial-christmas-party/298416",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
       "title": "Course Rep Christmas Social (2026)",
       "source_url": "https://durhamsu.native.fm/event/course-rep-christmas-social-2026/298120",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "The Durham Finance Forum - Executive Team ONLY (London Event)",
+      "source_url": "https://durhamsu.native.fm/event/the-durham-finance-forum-executive-team-only-london-event/290790",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "The Durham Finance Forum organised by DUFS (London)",
+      "source_url": "https://durhamsu.native.fm/event/the-durham-finance-forum-organised-by-dufs-london/298524",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
