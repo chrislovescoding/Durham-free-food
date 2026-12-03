@@ -1,48 +1,6 @@
 {
-  "updated_at": "2026-12-02T15:59:31.979158Z",
+  "updated_at": "2026-12-03T20:28:40.250606Z",
   "candidates": [
-    {
-      "title": "Nothern Societies Event",
-      "source_url": "https://durhamsu.native.fm/event/nothern-societies-event/297816",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Insider Insights",
-      "source_url": "https://durhamsu.native.fm/event/insider-insights/298631",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Wed 2nd Dec 13:30 Returning Beginners Silks",
-      "source_url": "https://durhamsu.native.fm/event/wed-2nd-dec-13-30-returning-beginners-silks/298414",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Wed 25 Nov 14:30 Beginners Silks",
-      "source_url": "https://durhamsu.native.fm/event/wed-25-nov-14-30-beginners-silks-1/298424",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Cosyfest",
-      "source_url": "https://durhamsu.native.fm/event/cosyfest/298318",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Thurs 3rd Dec 16:15 Open Training",
-      "source_url": "https://durhamsu.native.fm/event/thurs-3rd-dec-16-15-open-training/298423",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
     {
       "title": "Pottery Painting",
       "source_url": "https://durhamsu.native.fm/event/pottery-painting-33/298527",
@@ -343,34 +301,6 @@
       },
       "media_urls": [
         "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/839960383_18371403757243956_8424872422358940265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMzQzNTgyOTc2MTQxMTEzOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=nQq_UDCufkkQ7kNvwFRjv0Q&_nc_oc=AdobPIkUTKmYK1Bsa6otjT08uW_Bn3ibkBDKKkNAMokehR9jv3UyORnIeofDPrW58L4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=gcBimvws0fXZO90lB8C8TQ&_nc_ss=7b60f&oh=00_AQRECiSWLChqilWHZOuTQzMUki77Jvj6BFnW8SNlqN83Cw&oe=6AFAE855"
-      ],
-      "kind": "social_post_review",
-      "reason": "Image text is missing, unreadable or incomplete; inspect the original images and caption",
-      "needs_visual_review": true
-    },
-    {
-      "title": "Save the date for our annual Adventure Ball taking place on Sunday the 6th December this year! The ball will be a splendid event for all the adventuri",
-      "source_id": "social-instagram",
-      "source_url": "https://www.instagram.com/p/DeEnw7yturc/",
-      "post_id": "social-46a5f34377a16903c0",
-      "society": "Caving (Durham University Speleological Association)",
-      "evidence": {
-        "caption": {
-          "text": "Save the date for our annual Adventure Ball taking place on Sunday the 6th December this year! The ball will be a splendid event for all the adventuring societies, including hillwalking, canoeing, caving, climbing, wild swimming, and scouts! More details to come soon🌲🎊❄️🥾",
-          "free_food": null
-        },
-        "image_ocr": {
-          "text": "",
-          "free_food": null,
-          "status": "invalidated",
-          "coverage_complete": false,
-          "expected_images": 1,
-          "inspected_images": 0,
-          "images": []
-        }
-      },
-      "media_urls": [
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/837858164_18376695460240385_1210207997032269327_n.jpg?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMDQ5NzI1NTU2MjI3NTU0OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTM1MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=RIxxzDLZmMIQ7kNvwH4uLXC&_nc_oc=Ado7JEYpdPC2QCtT8JKps2cG-JY4EPUNE9NbsejSBMZ4IZqsYBh01S0ZNox0U4yNNoY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=gcBimvws0fXZO90lB8C8TQ&_nc_ss=7b60f&oh=00_AQQtQiuMtRNyVRWNtat5v5LR6_-JfgIt82EmX9a4a6i0AQ&oe=6AFAFED9"
       ],
       "kind": "social_post_review",
       "reason": "Image text is missing, unreadable or incomplete; inspect the original images and caption",
