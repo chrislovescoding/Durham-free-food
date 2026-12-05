@@ -1,41 +1,6 @@
 {
-  "updated_at": "2026-12-03T20:28:40.250606Z",
+  "updated_at": "2026-12-05T02:21:00.204973Z",
   "candidates": [
-    {
-      "title": "Pottery Painting",
-      "source_url": "https://durhamsu.native.fm/event/pottery-painting-33/298527",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "DU x NU Scuba Diving Winter Ball",
-      "source_url": "https://durhamsu.native.fm/event/du-x-nu-scuba-diving-winter-ball/297477",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Christmas dinner @ Spags",
-      "source_url": "https://durhamsu.native.fm/event/christmas-dinner-spags/298389",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Fri 4th Dec 14:30 Intermediate Hoop",
-      "source_url": "https://durhamsu.native.fm/event/fri-4th-dec-14-30-intermediate-hoop/298421",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "Fri 4th Dec 15:30 Beginners Hoop",
-      "source_url": "https://durhamsu.native.fm/event/fri-4th-dec-15-30-beginners-hoop/298422",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
     {
       "title": "York Trip",
       "source_url": "https://durhamsu.native.fm/event/york-trip/296775",
@@ -53,6 +18,13 @@
     {
       "title": "DUSAGG Christmas Sleepover 2026 - Standard Ticket (incl overnight)",
       "source_url": "https://durhamsu.native.fm/event/dusagg-christmas-sleepover-2026-standard-ticket-incl-overnight/297370",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "PPE Society Christmas Meal",
+      "source_url": "https://durhamsu.native.fm/event/ppe-society-christmas-meal/298835",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
