@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:21:00.204973Z",
+  "updated_at": "2026-12-06T01:33:20.497407Z",
   "posts": [
     {
       "id": "social-889843dd81778878da",
@@ -36282,29 +36282,15 @@
       "provider": "public_html"
     },
     {
-      "url": "https://www.instagram.com/durhamabsoc/",
+      "url": "https://www.instagram.com/durham.university.aikido/",
       "platform": "instagram",
-      "society": "Ahlulbayt Society",
+      "society": "Aikido",
       "status": "rate_limited",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
       "error": "HTTP 429; remaining platform requests deferred",
-      "retained_count": 0,
-      "storage_limit_reached": false,
-      "provider": "public_html"
-    },
-    {
-      "url": "https://www.instagram.com/durham.university.aikido/",
-      "platform": "instagram",
-      "society": "Aikido",
-      "status": "deferred",
-      "last_attempt_at": "2026-11-30T01:51:31.941323Z",
-      "last_success_at": null,
-      "posts_collected": 0,
-      "window_limited": true,
-      "error": "Platform deferred after HTTP 429",
       "retained_count": 0,
       "storage_limit_reached": false,
       "provider": "public_html"
@@ -40314,20 +40300,6 @@
       "provider": "public_html"
     },
     {
-      "url": "https://www.facebook.com/93clubdurham/",
-      "platform": "facebook",
-      "society": "93% Club Durham",
-      "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
-      "last_success_at": null,
-      "posts_collected": 0,
-      "window_limited": true,
-      "error": "No owned post captions are exposed in this public response",
-      "retained_count": 0,
-      "storage_limit_reached": false,
-      "provider": "public_html"
-    },
-    {
       "url": "https://www.instagram.com/duramacs/",
       "platform": "instagram",
       "society": "African and Caribbean Society",
@@ -40342,11 +40314,39 @@
       "provider": "public_html"
     },
     {
+      "url": "https://www.facebook.com/93clubdurham/",
+      "platform": "facebook",
+      "society": "93% Club Durham",
+      "status": "no_public_posts",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
+      "last_success_at": null,
+      "posts_collected": 0,
+      "window_limited": true,
+      "error": "No owned post captions are exposed in this public response",
+      "retained_count": 0,
+      "storage_limit_reached": false,
+      "provider": "public_html"
+    },
+    {
+      "url": "https://www.instagram.com/durhamabsoc/",
+      "platform": "instagram",
+      "society": "Ahlulbayt Society",
+      "status": "deferred",
+      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_success_at": null,
+      "posts_collected": 0,
+      "window_limited": true,
+      "error": "Platform deferred after HTTP 429",
+      "retained_count": 0,
+      "storage_limit_reached": false,
+      "provider": "public_html"
+    },
+    {
       "url": "https://www.facebook.com/duaikido/",
       "platform": "facebook",
       "society": "Aikido",
       "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40360,7 +40360,7 @@
       "platform": "facebook",
       "society": "Amnesty International",
       "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40374,7 +40374,7 @@
       "platform": "facebook",
       "society": "Anglo-Japanese Society",
       "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40388,7 +40388,7 @@
       "platform": "facebook",
       "society": "Arthur Holmes Geological Society",
       "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40401,12 +40401,12 @@
       "url": "https://www.facebook.com/durhamuniversityballetcompany/",
       "platform": "facebook",
       "society": "Ballet Company",
-      "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "status": "login_required",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
-      "error": "No owned post captions are exposed in this public response",
+      "error": "Source redirected to a login or verification page",
       "retained_count": 0,
       "storage_limit_reached": false,
       "provider": "public_html"
@@ -40416,7 +40416,7 @@
       "platform": "facebook",
       "society": "Bar Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40430,7 +40430,7 @@
       "platform": "facebook",
       "society": "Brazilian Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40444,7 +40444,7 @@
       "platform": "facebook",
       "society": "British Sign Language Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40458,7 +40458,7 @@
       "platform": "facebook",
       "society": "buddhist Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40472,7 +40472,7 @@
       "platform": "facebook",
       "society": "Burmese Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40486,7 +40486,7 @@
       "platform": "facebook",
       "society": "Calisthenics",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40500,7 +40500,7 @@
       "platform": "facebook",
       "society": "Canadian Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40514,7 +40514,7 @@
       "platform": "facebook",
       "society": "Catholic Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40528,7 +40528,7 @@
       "platform": "facebook",
       "society": "Caving (Durham University Speleological Association)",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40542,7 +40542,7 @@
       "platform": "facebook",
       "society": "Change Ringers",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40556,7 +40556,7 @@
       "platform": "facebook",
       "society": "Chem Soc",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40570,7 +40570,7 @@
       "platform": "facebook",
       "society": "Chinese Student & Scholars Association",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40584,7 +40584,7 @@
       "platform": "facebook",
       "society": "Chinese Studies Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40598,7 +40598,7 @@
       "platform": "facebook",
       "society": "Christian Union",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40612,7 +40612,7 @@
       "platform": "facebook",
       "society": "Classic Film",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40626,7 +40626,7 @@
       "platform": "facebook",
       "society": "Computing",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40640,7 +40640,7 @@
       "platform": "facebook",
       "society": "Consulting Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40654,7 +40654,7 @@
       "platform": "facebook",
       "society": "Creative Writing",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40668,7 +40668,7 @@
       "platform": "facebook",
       "society": "Crochet",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40682,7 +40682,7 @@
       "platform": "facebook",
       "society": "Cypriot Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40696,7 +40696,7 @@
       "platform": "facebook",
       "society": "Dancesport Team",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40710,7 +40710,7 @@
       "platform": "facebook",
       "society": "Disabilities and Carers Association",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40724,7 +40724,7 @@
       "platform": "facebook",
       "society": "Disney",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40738,7 +40738,7 @@
       "platform": "facebook",
       "society": "DJ Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40752,7 +40752,7 @@
       "platform": "facebook",
       "society": "DU Coffee Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40766,7 +40766,7 @@
       "platform": "facebook",
       "society": "DUCFS",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40780,7 +40780,7 @@
       "platform": "facebook",
       "society": "DUCK",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40794,7 +40794,7 @@
       "platform": "facebook",
       "society": "Durham Hindu Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40808,7 +40808,7 @@
       "platform": "facebook",
       "society": "Durham Malaysian Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40822,7 +40822,7 @@
       "platform": "facebook",
       "society": "Durham Palestine Solidarity Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40836,7 +40836,7 @@
       "platform": "facebook",
       "society": "Durham Student Filmmaking",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40850,7 +40850,7 @@
       "platform": "facebook",
       "society": "Durham Tea Art",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40864,7 +40864,7 @@
       "platform": "facebook",
       "society": "Durham University Economics Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40878,7 +40878,7 @@
       "platform": "facebook",
       "society": "Durham University Filipino Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40892,7 +40892,7 @@
       "platform": "facebook",
       "society": "Durham University Marketing Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40906,7 +40906,7 @@
       "platform": "facebook",
       "society": "Durham University Photography Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40920,7 +40920,7 @@
       "platform": "facebook",
       "society": "Equestrian Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40934,7 +40934,7 @@
       "platform": "facebook",
       "society": "ESN (Erasmus Student Network) Durham",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40948,7 +40948,7 @@
       "platform": "facebook",
       "society": "Estranged and Care Leavers Association",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40962,7 +40962,7 @@
       "platform": "facebook",
       "society": "Expedition Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40976,7 +40976,7 @@
       "platform": "facebook",
       "society": "First Aid",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -40990,7 +40990,7 @@
       "platform": "facebook",
       "society": "Folk Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41004,7 +41004,7 @@
       "platform": "facebook",
       "society": "French Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41018,7 +41018,7 @@
       "platform": "facebook",
       "society": "German Languages & Cultures Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41032,7 +41032,7 @@
       "platform": "facebook",
       "society": "Global Health Durham",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41046,7 +41046,7 @@
       "platform": "facebook",
       "society": "Hellenistic Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41060,7 +41060,7 @@
       "platform": "facebook",
       "society": "Hill Walking",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41074,7 +41074,7 @@
       "platform": "facebook",
       "society": "Hispanic Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41088,7 +41088,7 @@
       "platform": "facebook",
       "society": "History of Art Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41102,7 +41102,7 @@
       "platform": "facebook",
       "society": "History Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41116,7 +41116,7 @@
       "platform": "facebook",
       "society": "Hong Kong",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41130,7 +41130,7 @@
       "platform": "facebook",
       "society": "Ice Skating Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41144,7 +41144,7 @@
       "platform": "facebook",
       "society": "Improvised Comedy/ Shellshock",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41158,7 +41158,7 @@
       "platform": "facebook",
       "society": "Indian Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41172,7 +41172,7 @@
       "platform": "facebook",
       "society": "Indonesian Student Community (DISC)",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41186,7 +41186,7 @@
       "platform": "facebook",
       "society": "Instep Dance Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41200,7 +41200,7 @@
       "platform": "facebook",
       "society": "International Students' Association",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41213,12 +41213,12 @@
       "url": "https://www.facebook.com/intfemsoc/",
       "platform": "facebook",
       "society": "Intersectional Feminist Society",
-      "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "status": "login_required",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
-      "error": "No owned post captions are exposed in this public response",
+      "error": "Source redirected to a login or verification page",
       "retained_count": 0,
       "storage_limit_reached": false,
       "provider": "public_html"
@@ -41227,12 +41227,12 @@
       "url": "https://www.facebook.com/duis2018/",
       "platform": "facebook",
       "society": "Irish Society",
-      "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "status": "login_required",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
-      "error": "No owned post captions are exposed in this public response",
+      "error": "Source redirected to a login or verification page",
       "retained_count": 0,
       "storage_limit_reached": false,
       "provider": "public_html"
@@ -41241,12 +41241,12 @@
       "url": "https://www.facebook.com/durhamitaliansociety/",
       "platform": "facebook",
       "society": "Italian Society",
-      "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "status": "login_required",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
-      "error": "No owned post captions are exposed in this public response",
+      "error": "Source redirected to a login or verification page",
       "retained_count": 0,
       "storage_limit_reached": false,
       "provider": "public_html"
@@ -41255,12 +41255,12 @@
       "url": "https://www.facebook.com/durhamjsoc/",
       "platform": "facebook",
       "society": "Jewish Society",
-      "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "status": "login_required",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
-      "error": "No owned post captions are exposed in this public response",
+      "error": "Source redirected to a login or verification page",
       "retained_count": 0,
       "storage_limit_reached": false,
       "provider": "public_html"
@@ -41269,12 +41269,12 @@
       "url": "https://www.facebook.com/durhamjusticesoc/",
       "platform": "facebook",
       "society": "Justice Society",
-      "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "status": "login_required",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
-      "error": "No owned post captions are exposed in this public response",
+      "error": "Source redirected to a login or verification page",
       "retained_count": 0,
       "storage_limit_reached": false,
       "provider": "public_html"
@@ -41283,12 +41283,12 @@
       "url": "https://www.facebook.com/durhamlwob/",
       "platform": "facebook",
       "society": "Lawyers without Borders",
-      "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "status": "login_required",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
-      "error": "No owned post captions are exposed in this public response",
+      "error": "Source redirected to a login or verification page",
       "retained_count": 0,
       "storage_limit_reached": false,
       "provider": "public_html"
@@ -41298,7 +41298,7 @@
       "platform": "facebook",
       "society": "Marrow",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41312,7 +41312,7 @@
       "platform": "facebook",
       "society": "Mexican Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41326,7 +41326,7 @@
       "platform": "facebook",
       "society": "Natural History Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41340,7 +41340,7 @@
       "platform": "facebook",
       "society": "Nightline",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41354,7 +41354,7 @@
       "platform": "facebook",
       "society": "Nordic Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41368,7 +41368,7 @@
       "platform": "facebook",
       "society": "Northern Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41382,7 +41382,7 @@
       "platform": "facebook",
       "society": "Pakistan Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41396,7 +41396,7 @@
       "platform": "facebook",
       "society": "Pal TV",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41410,7 +41410,7 @@
       "platform": "facebook",
       "society": "Palatinate",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41424,7 +41424,7 @@
       "platform": "facebook",
       "society": "People of Colour Association",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41438,7 +41438,7 @@
       "platform": "facebook",
       "society": "Philosophy Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41452,7 +41452,7 @@
       "platform": "facebook",
       "society": "Pokemon",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41466,7 +41466,7 @@
       "platform": "facebook",
       "society": "Poker Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41480,7 +41480,7 @@
       "platform": "facebook",
       "society": "Pole Dancing",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41494,7 +41494,7 @@
       "platform": "facebook",
       "society": "Polish Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41508,7 +41508,7 @@
       "platform": "facebook",
       "society": "Psychology Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41522,7 +41522,7 @@
       "platform": "facebook",
       "society": "Purple Radio",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41536,7 +41536,7 @@
       "platform": "facebook",
       "society": "Queer Sphere: Durham's LGBT+ Association",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41550,7 +41550,7 @@
       "platform": "facebook",
       "society": "Quiz Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41564,7 +41564,7 @@
       "platform": "facebook",
       "society": "Real Tennis",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41578,7 +41578,7 @@
       "platform": "facebook",
       "society": "Rock Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41592,7 +41592,7 @@
       "platform": "facebook",
       "society": "Russian Speaking Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41606,7 +41606,7 @@
       "platform": "facebook",
       "society": "Scout and Guide",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41620,7 +41620,7 @@
       "platform": "facebook",
       "society": "Sexpression Durham",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41634,7 +41634,7 @@
       "platform": "facebook",
       "society": "South African Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41648,7 +41648,7 @@
       "platform": "facebook",
       "society": "Students for Sensible Drug Policy",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41662,7 +41662,7 @@
       "platform": "facebook",
       "society": "Students of Mixed Cultural Identities",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41676,7 +41676,7 @@
       "platform": "facebook",
       "society": "Sustainable & Ethical Fashion",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41690,7 +41690,7 @@
       "platform": "facebook",
       "society": "Sustainable Finance",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41704,7 +41704,7 @@
       "platform": "facebook",
       "society": "Swing",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41718,7 +41718,7 @@
       "platform": "facebook",
       "society": "Taiwanese Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41732,7 +41732,7 @@
       "platform": "facebook",
       "society": "Taylor Swift",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41746,7 +41746,7 @@
       "platform": "facebook",
       "society": "Thai Boxing",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41760,7 +41760,7 @@
       "platform": "facebook",
       "society": "Thai Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41774,7 +41774,7 @@
       "platform": "facebook",
       "society": "Theology Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41788,7 +41788,7 @@
       "platform": "facebook",
       "society": "Treasure Trap",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41802,7 +41802,7 @@
       "platform": "facebook",
       "society": "Turkish Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41816,7 +41816,7 @@
       "platform": "facebook",
       "society": "UNICEF on Campus",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41830,7 +41830,7 @@
       "platform": "facebook",
       "society": "Vietnamese Society",
       "status": "no_public_posts",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41844,7 +41844,7 @@
       "platform": "facebook",
       "society": "Welsh Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41858,7 +41858,7 @@
       "platform": "facebook",
       "society": "Werewolf Society",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41872,7 +41872,7 @@
       "platform": "facebook",
       "society": "Women in Business",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41886,7 +41886,7 @@
       "platform": "facebook",
       "society": "Women in STEM",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41900,7 +41900,7 @@
       "platform": "facebook",
       "society": "Womxn's Association",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41914,7 +41914,7 @@
       "platform": "facebook",
       "society": "Working Class Students Association",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -41928,7 +41928,7 @@
       "platform": "facebook",
       "society": "World Cinema",
       "status": "login_required",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "last_success_at": null,
       "posts_collected": 0,
       "window_limited": true,
@@ -50406,12 +50406,12 @@
       "type": "social_posts",
       "state": "partial",
       "status": "partial",
-      "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
       "accounts_total": 443,
       "accounts_checked": 116,
       "accounts_unsupported": 39,
       "accounts_successful": 0,
-      "accounts_blocked": 103,
+      "accounts_blocked": 110,
       "posts_collected": 0,
       "posts_stored": 26,
       "parsed_count": 0,
@@ -50519,7 +50519,7 @@
     }
   },
   "coverage": {
-    "updated_at": "2026-12-05T02:21:00.204973Z",
+    "updated_at": "2026-12-06T01:33:20.497407Z",
     "summary": {
       "total_societies": 335,
       "societies_with_accounts": 293,
@@ -50548,7 +50548,7 @@
               {
                 "provider": "public_html",
                 "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "No owned post captions are exposed in this public response"
@@ -50723,11 +50723,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "rate_limited",
+                "status": "deferred",
                 "last_attempt_at": "2026-12-05T02:21:00.204973Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "HTTP 429; remaining platform requests deferred"
+                "error": "Platform deferred after HTTP 429"
               },
               {
                 "provider": "meta_api",
@@ -50770,7 +50770,7 @@
               {
                 "provider": "public_html",
                 "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "No owned post captions are exposed in this public response"
@@ -50796,11 +50796,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "deferred",
-                "last_attempt_at": "2026-11-30T01:51:31.941323Z",
+                "status": "rate_limited",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "Platform deferred after HTTP 429"
+                "error": "HTTP 429; remaining platform requests deferred"
               },
               {
                 "provider": "meta_api",
@@ -50935,7 +50935,7 @@
               {
                 "provider": "public_html",
                 "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "No owned post captions are exposed in this public response"
@@ -51008,7 +51008,7 @@
               {
                 "provider": "public_html",
                 "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "No owned post captions are exposed in this public response"
@@ -51406,7 +51406,7 @@
               {
                 "provider": "public_html",
                 "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "No owned post captions are exposed in this public response"
@@ -51873,11 +51873,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "status": "login_required",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "No owned post captions are exposed in this public response"
+                "error": "Source redirected to a login or verification page"
               },
               {
                 "provider": "meta_api",
@@ -51981,7 +51981,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -52410,7 +52410,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -52529,7 +52529,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -52648,7 +52648,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -52721,7 +52721,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -52886,7 +52886,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -52959,7 +52959,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -53124,7 +53124,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -53197,7 +53197,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -53327,7 +53327,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -53400,7 +53400,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -53638,7 +53638,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -53711,7 +53711,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -53818,7 +53818,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -53903,7 +53903,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -54147,7 +54147,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -54266,7 +54266,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -54401,7 +54401,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -54474,7 +54474,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -54620,7 +54620,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -54805,7 +54805,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -55048,7 +55048,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -55201,7 +55201,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -55240,7 +55240,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -55359,7 +55359,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -55432,7 +55432,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -55505,7 +55505,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -55821,7 +55821,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -55894,7 +55894,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -56013,7 +56013,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -56132,7 +56132,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -56205,7 +56205,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -56564,7 +56564,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -56603,7 +56603,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -56993,7 +56993,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -57088,7 +57088,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -57675,7 +57675,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -57794,7 +57794,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -57867,7 +57867,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -57997,7 +57997,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -58292,7 +58292,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -58422,7 +58422,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -58614,7 +58614,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -58779,7 +58779,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -59082,7 +59082,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -59386,7 +59386,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -59459,7 +59459,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -59532,7 +59532,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -59605,7 +59605,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -59678,7 +59678,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -59751,7 +59751,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -60008,7 +60008,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -60081,7 +60081,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -60246,7 +60246,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -60365,7 +60365,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -60484,7 +60484,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -60649,7 +60649,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -60721,11 +60721,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "status": "login_required",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "No owned post captions are exposed in this public response"
+                "error": "Source redirected to a login or verification page"
               },
               {
                 "provider": "meta_api",
@@ -60840,11 +60840,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "status": "login_required",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "No owned post captions are exposed in this public response"
+                "error": "Source redirected to a login or verification page"
               },
               {
                 "provider": "meta_api",
@@ -61005,11 +61005,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "status": "login_required",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "No owned post captions are exposed in this public response"
+                "error": "Source redirected to a login or verification page"
               },
               {
                 "provider": "meta_api",
@@ -61124,11 +61124,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "status": "login_required",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "No owned post captions are exposed in this public response"
+                "error": "Source redirected to a login or verification page"
               },
               {
                 "provider": "meta_api",
@@ -61258,11 +61258,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "status": "login_required",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "No owned post captions are exposed in this public response"
+                "error": "Source redirected to a login or verification page"
               },
               {
                 "provider": "meta_api",
@@ -61811,11 +61811,11 @@
             "providers": [
               {
                 "provider": "public_html",
-                "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "status": "login_required",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
-                "error": "No owned post captions are exposed in this public response"
+                "error": "Source redirected to a login or verification page"
               },
               {
                 "provider": "meta_api",
@@ -62123,7 +62123,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -62446,7 +62446,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -62684,7 +62684,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -62928,7 +62928,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63074,7 +63074,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63147,7 +63147,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63370,7 +63370,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63443,7 +63443,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63521,7 +63521,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63605,7 +63605,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63705,7 +63705,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63931,7 +63931,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -63997,7 +63997,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64070,7 +64070,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64143,7 +64143,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64354,7 +64354,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64461,7 +64461,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64500,7 +64500,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64573,7 +64573,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64692,7 +64692,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64775,7 +64775,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64852,7 +64852,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -64925,7 +64925,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -65251,7 +65251,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -65558,7 +65558,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -65972,7 +65972,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66045,7 +66045,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66118,7 +66118,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66191,7 +66191,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66275,7 +66275,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66348,7 +66348,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66467,7 +66467,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66562,7 +66562,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66635,7 +66635,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -66860,7 +66860,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -67120,7 +67120,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -67159,7 +67159,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -67324,7 +67324,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -67454,7 +67454,7 @@
               {
                 "provider": "public_html",
                 "status": "no_public_posts",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "No owned post captions are exposed in this public response"
@@ -67600,7 +67600,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -67673,7 +67673,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -67804,7 +67804,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -67980,7 +67980,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -68137,7 +68137,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -68210,7 +68210,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"
@@ -68249,7 +68249,7 @@
               {
                 "provider": "public_html",
                 "status": "login_required",
-                "last_attempt_at": "2026-12-05T02:21:00.204973Z",
+                "last_attempt_at": "2026-12-06T01:33:20.497407Z",
                 "last_success_at": null,
                 "posts_collected": 0,
                 "error": "Source redirected to a login or verification page"

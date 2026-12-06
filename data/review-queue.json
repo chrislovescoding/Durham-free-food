@@ -1,23 +1,9 @@
 {
-  "updated_at": "2026-12-05T02:21:00.204973Z",
+  "updated_at": "2026-12-06T01:33:20.497407Z",
   "candidates": [
     {
-      "title": "York Trip",
-      "source_url": "https://durhamsu.native.fm/event/york-trip/296775",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "DUSAGG Christmas Sleepover 2026 - Saturday only (incl Christmas Dinner) and/or Driver Ticket",
-      "source_url": "https://durhamsu.native.fm/event/dusagg-christmas-sleepover-2026-saturday-only-incl-christmas-dinner-and-or-driver-ticket/297365",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
-    {
-      "title": "DUSAGG Christmas Sleepover 2026 - Standard Ticket (incl overnight)",
-      "source_url": "https://durhamsu.native.fm/event/dusagg-christmas-sleepover-2026-standard-ticket-incl-overnight/297370",
+      "title": "Adventure Ball ENTS Ticket",
+      "source_url": "https://durhamsu.native.fm/event/adventure-ball-ents-ticket/298858",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
