@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:33:20.497407Z",
+  "updated_at": "2026-12-07T01:47:10.690004Z",
   "timezone": "Europe/London",
   "events": [
     {
@@ -20,7 +20,7 @@
       "source_label": "DAISI · Luma calendar",
       "description": "Get up-to-date information at: https://luma.com/der7ecxe\n\nAddress:\nWhitechurch Durham\nDurham, England\nUnited Kingdom\n\nHosted by Theo Farrell",
       "dietary": [],
-      "verified_at": "2026-12-06T01:33:20.497407Z",
+      "verified_at": "2026-12-07T01:47:10.690004Z",
       "temporal_status": "past"
     },
     {
@@ -41,7 +41,7 @@
       "source_label": "DAISI · Luma calendar",
       "description": "Get up-to-date information at: https://luma.com/gm6exm7e\n\nAddress:\nWhitechurch Durham\nDurham, England\nUnited Kingdom\n\nHosted by Theo Farrell",
       "dietary": [],
-      "verified_at": "2026-12-06T01:33:20.497407Z",
+      "verified_at": "2026-12-07T01:47:10.690004Z",
       "temporal_status": "past"
     },
     {
@@ -62,7 +62,7 @@
       "source_label": "DAISI · Luma calendar",
       "description": "Get up-to-date information at: https://luma.com/wyn0vecv\n\nAddress:\nDepartment of Mathematical Sciences & Department of Computer Science • Durham University\nMCS0001 (Scott Logic)\nDurham, England\nUnited Kingdom\n\nHosted by Theo Farrell",
       "dietary": [],
-      "verified_at": "2026-12-06T01:33:20.497407Z",
+      "verified_at": "2026-12-07T01:47:10.690004Z",
       "temporal_status": "past"
     },
     {
@@ -83,7 +83,7 @@
       "source_label": "DAISI · Luma calendar",
       "description": "Get up-to-date information at: https://luma.com/decd0qva\n\nAddress:\nTeaching and Learning Centre • Durham University\nTLC033\nDurham, England\nUnited Kingdom\n\nHosted by Theo Farrell",
       "dietary": [],
-      "verified_at": "2026-12-06T01:33:20.497407Z",
+      "verified_at": "2026-12-07T01:47:10.690004Z",
       "temporal_status": "past"
     },
     {
@@ -104,7 +104,7 @@
       "source_label": "DAISI · Luma calendar",
       "description": "Get up-to-date information at: https://luma.com/2y2d4wgl\n\nAddress:\nWhitechurch Durham\nDurham, England\nUnited Kingdom\n\nHosted by Theo Farrell",
       "dietary": [],
-      "verified_at": "2026-12-06T01:33:20.497407Z",
+      "verified_at": "2026-12-07T01:47:10.690004Z",
       "temporal_status": "past"
     },
     {
@@ -125,7 +125,7 @@
       "source_label": "DAISI · Luma calendar",
       "description": "Get up-to-date information at: https://luma.com/bdqov43i\n\nAddress:\nTeaching and Learning Centre • Durham University\nTLC039\nDurham, England\nUnited Kingdom\n\nHosted by Theo Farrell",
       "dietary": [],
-      "verified_at": "2026-12-06T01:33:20.497407Z",
+      "verified_at": "2026-12-07T01:47:10.690004Z",
       "temporal_status": "past"
     },
     {
@@ -857,11 +857,11 @@
       "url": "https://durhamsu.native.fm/events",
       "label": "Durham SU · What's On",
       "name": "Durham SU · What's On",
-      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
+      "last_attempt_at": "2026-12-07T01:47:10.690004Z",
       "status": "ok",
-      "last_success_at": "2026-12-06T01:33:20.497407Z",
-      "events_seen": 51,
-      "parsed_count": 51,
+      "last_success_at": "2026-12-07T01:47:10.690004Z",
+      "events_seen": 40,
+      "parsed_count": 40,
       "eligible_count": 0,
       "candidate_count": 7,
       "parse_error_count": 0,
@@ -873,9 +873,9 @@
       "url": "https://api2.luma.com/ics/get?entity=calendar&id=cal-lvIwlKjJGAceOBN",
       "label": "DAISI · Luma calendar",
       "name": "DAISI · Luma calendar",
-      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
+      "last_attempt_at": "2026-12-07T01:47:10.690004Z",
       "status": "ok",
-      "last_success_at": "2026-12-06T01:33:20.497407Z",
+      "last_success_at": "2026-12-07T01:47:10.690004Z",
       "events_seen": 32,
       "parsed_count": 32,
       "eligible_count": 6,
@@ -889,14 +889,14 @@
       "url": "https://www.durhamsu.com/groups/studentgroups/",
       "label": "Durham Students' Union",
       "name": "Durham Students' Union",
-      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
+      "last_attempt_at": "2026-12-07T01:47:10.690004Z",
       "status": "partial",
-      "last_success_at": "2026-12-06T01:33:20.497407Z",
+      "last_success_at": "2026-12-07T01:47:10.690004Z",
       "society_count": 335,
       "parsed_count": 335,
       "profiles_failed": 0,
       "profile_errors": [],
-      "societies_with_accounts": 120,
+      "societies_with_accounts": 121,
       "discovery_partial": 5
     },
     {
@@ -906,11 +906,11 @@
       "url": "https://www.instagram.com/",
       "status": "partial",
       "parsed_count": 0,
-      "posts_stored": 773,
-      "account_count": 289,
-      "accounts_checked": 1,
+      "posts_stored": 772,
+      "account_count": 290,
+      "accounts_checked": 290,
       "accounts_with_posts": 208,
-      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
+      "last_attempt_at": "2026-12-07T01:47:10.690004Z",
       "last_success_at": "2026-11-12T01:51:12.143200Z"
     },
     {
@@ -924,7 +924,7 @@
       "account_count": 154,
       "accounts_checked": 115,
       "accounts_with_posts": 0,
-      "last_attempt_at": "2026-12-06T01:33:20.497407Z",
+      "last_attempt_at": "2026-12-07T01:47:10.690004Z",
       "last_success_at": null
     }
   ],
@@ -943,16 +943,16 @@
     "social_ingestion": "Collected Instagram/Facebook captions and image text are reviewed for food events; full-directory coverage and provider status are in social-posts.json.",
     "society_count": 335,
     "directory_status": "partial",
-    "social_post_count": 773,
-    "social_account_count": 443,
+    "social_post_count": 772,
+    "social_account_count": 444,
     "society_coverage": {
       "total_societies": 335,
-      "societies_with_accounts": 293,
+      "societies_with_accounts": 294,
       "societies_with_recent_posts": 0,
-      "societies_needing_accounts": 42,
-      "societies_needing_attention": 85,
+      "societies_needing_accounts": 41,
+      "societies_needing_attention": 86,
       "societies_stale": 208,
-      "post_count": 773
+      "post_count": 772
     },
     "ai_event_count": 13,
     "ai_review_count": 58,

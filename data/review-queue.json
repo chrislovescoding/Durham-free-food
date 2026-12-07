@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-06T01:33:20.497407Z",
+  "updated_at": "2026-12-07T01:47:10.690004Z",
   "candidates": [
-    {
-      "title": "Adventure Ball ENTS Ticket",
-      "source_url": "https://durhamsu.native.fm/event/adventure-ball-ents-ticket/298858",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
     {
       "title": "PPE Society Christmas Meal",
       "source_url": "https://durhamsu.native.fm/event/ppe-society-christmas-meal/298835",
@@ -32,6 +25,13 @@
     {
       "title": "Course Rep Christmas Social (2026)",
       "source_url": "https://durhamsu.native.fm/event/course-rep-christmas-social-2026/298120",
+      "kind": "needs_food_confirmation",
+      "reason": "Food mentioned without an explicit free-food promise",
+      "source_id": "durham-su-native"
+    },
+    {
+      "title": "? Newcastle Christmas Market Trip ?",
+      "source_url": "https://durhamsu.native.fm/event/newcastle-christmas-market-trip/298871",
       "kind": "needs_food_confirmation",
       "reason": "Food mentioned without an explicit free-food promise",
       "source_id": "durham-su-native"
