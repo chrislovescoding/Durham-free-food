@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-07T01:47:10.690004Z",
+  "updated_at": "2026-12-08T06:41:53.573643Z",
   "candidates": [
-    {
-      "title": "PPE Society Christmas Meal",
-      "source_url": "https://durhamsu.native.fm/event/ppe-society-christmas-meal/298835",
-      "kind": "needs_food_confirmation",
-      "reason": "Food mentioned without an explicit free-food promise",
-      "source_id": "durham-su-native"
-    },
     {
       "title": "Wed 9th Dec 13:30 Intermediate Aerial Christmas Party",
       "source_url": "https://durhamsu.native.fm/event/wed-9th-dec-13-30-intermediate-aerial-christmas-party/298415",
@@ -231,34 +224,6 @@
       },
       "media_urls": [
         "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/841480946_18131241988783451_1217735535164855647_n.heic?stp=dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=104&ig_cache_key=NDAwNDE3MDgwMjk4ODczNjQ2MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Y_VMLDpqeG0Q7kNvwHpLx0Z&_nc_oc=AdqIMvAxxoXphxM1bFGEFldcIoLwVDsGDUnXgXdUuz0I8rhugNvU5TycClMfxNYiVuc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=5WSu4Yv-ARQtj2dcKzp0Zw&_nc_ss=7b60f&oh=00_AQQk8uSUwCFMJLl0jEz3TWGOCbK-H9Klo0f8iibaT5wgTg&oe=6AE9AA76"
-      ],
-      "kind": "social_post_review",
-      "reason": "Image text is missing, unreadable or incomplete; inspect the original images and caption",
-      "needs_visual_review": true
-    },
-    {
-      "title": "FRESHERS TRIPS!",
-      "source_id": "social-instagram",
-      "source_url": "https://www.instagram.com/p/DePD60SAAhD/",
-      "post_id": "social-a9d4816a1b14a54ba7",
-      "society": "Caving (Durham University Speleological Association)",
-      "evidence": {
-        "caption": {
-          "text": "FRESHERS TRIPS!\n\nDUSA's Freshers Trips are coming up! Whether you’ve never been underground before or you’re already a seasoned cave explorer, come along and give caving a go.\n\nNo previous caving experience needed! We’ll provide the guidance, gear, and help you need.\n\nInterested? Fill in our interest form here:\nhttps://forms.gle/tpqa7YXCbnakZB769",
-          "free_food": null
-        },
-        "image_ocr": {
-          "text": "",
-          "free_food": null,
-          "status": "invalidated",
-          "coverage_complete": false,
-          "expected_images": 1,
-          "inspected_images": 0,
-          "images": []
-        }
-      },
-      "media_urls": [
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/839960383_18371403757243956_8424872422358940265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMzQzNTgyOTc2MTQxMTEzOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=nQq_UDCufkkQ7kNvwFRjv0Q&_nc_oc=AdobPIkUTKmYK1Bsa6otjT08uW_Bn3ibkBDKKkNAMokehR9jv3UyORnIeofDPrW58L4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=gcBimvws0fXZO90lB8C8TQ&_nc_ss=7b60f&oh=00_AQRECiSWLChqilWHZOuTQzMUki77Jvj6BFnW8SNlqN83Cw&oe=6AFAE855"
       ],
       "kind": "social_post_review",
       "reason": "Image text is missing, unreadable or incomplete; inspect the original images and caption",
